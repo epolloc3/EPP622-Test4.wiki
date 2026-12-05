@@ -10,3 +10,12 @@
 * A re-analysis with one parameter or tool swapped (different trimming stringency, different aligner, different normalization/filtering threshold), with a direct comparison of how many genes change call status and why.
 * A heatmap of the top ~50 DE genes with sample clustering, interpreted against the experimental design.
 Redo the same pipeline on a different set of data (maybe your own data!)
+
+
+Ella to do before turning in:
+- add paths to all of the multi qc info 
+- add deg graphs from r studio server 
+- PCA and others 
+- heatmap or functional enrichment analysis 
+- put a link to other git hub for the heifer project
+-reflection
