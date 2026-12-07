@@ -12,8 +12,7 @@
 Redo the same pipeline on a different set of data (maybe your own data!)
 
 
-Ella to do before turning in:
-- add paths to all of the multi qc info 
+Ella to do before turning in: 
 - add deg graphs from r studio server 
 - PCA and others 
 - heatmap or functional enrichment analysis 
