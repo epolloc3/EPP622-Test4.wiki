@@ -13,6 +13,5 @@ Redo the same pipeline on a different set of data (maybe your own data!)
 
 
 Ella to do before turning in: 
-- add deg tables
 - put a link to other git hub for the heifer project
--reflection
+- reflection
